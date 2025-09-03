@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gabriela Brail
 
-<img src="YOUR_IMAGE_URL_HERE" alt="Gabriela Brail" width="200" align="right" />
+<img src="linkedin.png" alt="Gabriela Brail" width="200" align="right" />
 
 📍 Israel | 📞 +972 523 381 612  
 ✉️ Gabrielab5000@gmail.com  
