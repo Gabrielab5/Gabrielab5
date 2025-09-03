@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gabriela Brail
 
-<img src="linkedin.png" alt="Gabriela Brail" width="200" align="right" />
+<img src="linkedin.png" alt="Gabriela Brail" width="140" align="right" style="border-radius: 50%;"/>
 
 📍 Israel | 📞 +972 523 381 612  
 ✉️ Gabrielab5000@gmail.com  
@@ -42,16 +42,16 @@ I love to always be updated with new technologies and AI tools to be the best in
 
 ## 🌟 Projects
 
-### Electricity Optimization Web App *(Dec 2024–June 2025)*
+### ⚡ Electricity Optimization Web App *(Dec 2024–June 2025)*
 - Responsive web/mobile site using React to optimize household electricity consumption.
 - Backend with Supabase & Python, GCP deployment.
 - Advanced AI for data analysis, process optimization, and full-stack system architecture.
 
-### Social Network for Doctors *(Team Project, Oct 2024)*
+### 🩺  Social Network for Doctors *(Team Project, Oct 2024)*
 - Agile team development of a secure, scalable medical social platform.
 - React.js, Node.js, MongoDB, CI/CD with GitHub Actions, integration testing with Jest.
 
-### Movie Booking Backend System *(March 2025)*
+### 🎬  Movie Booking Backend System *(March 2025)*
 - Java Spring Boot, Microservices, RESTful APIs, Jakarta Bean Validation.
 - Unit/integration tests using JUnit, custom error responses, CI/CD.
 
